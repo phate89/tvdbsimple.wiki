@@ -39,13 +39,14 @@ Returns a list of languages with their info.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> lng = tvdb.Languages()
     >>> response = lng.all()
     >>> lng.all[0]['englishName']
     'Chinese'
+```
 
 #### `get_token`(self, forceNew=False)
 
@@ -64,13 +65,14 @@ Returns a dict rwith all the language info.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> lng = tvdb.Languages()
     >>> response = lng.language(7)
     >>> response['englishName']
     'English'
+```
 
 #### `refresh_token`(self)
 
