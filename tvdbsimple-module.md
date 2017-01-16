@@ -1,5 +1,3 @@
-# tvdbsimple module
-
 `tvdbsimple` is a wrapper, written in Python, for TheTVDb.com 
 API v2.  By calling the functions available in `tvdbsimple` you can simplify 
 your code and easily access a vast amount of tv and cast data. To find 
