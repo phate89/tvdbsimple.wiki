@@ -14,7 +14,7 @@ Missing API key exception class in case of missing api
 
 
 
-#### Ancestors (in MRO)
+### Ancestors (in MRO)
 
     tvdbsimple.base.APIKeyError
 
@@ -26,11 +26,11 @@ Missing API key exception class in case of missing api
 
 
 
-#### Class variables
+### Class variables
 
-###### `tvdbsimple.base.args`
+#### `tvdbsimple.base.args`
 
-###### `tvdbsimple.base.message`
+#### `tvdbsimple.base.message`
 
 ### `tvdbsimple.base.AuthenticationError`
 
@@ -38,7 +38,7 @@ Authentication exception class for authentication errors
 
 
 
-#### Ancestors (in MRO)
+### Ancestors (in MRO)
 
     tvdbsimple.base.AuthenticationError
 
@@ -50,11 +50,11 @@ Authentication exception class for authentication errors
 
 
 
-#### Class variables
+### Class variables
 
-###### `tvdbsimple.base.args`
+#### `tvdbsimple.base.args`
 
-###### `tvdbsimple.base.message`
+#### `tvdbsimple.base.message`
 
 ### `tvdbsimple.base.TVDB`
 
@@ -64,7 +64,7 @@ Basic Authentication class for API key, login and token automatic handling funct
 
 
 
-#### Ancestors (in MRO)
+### Ancestors (in MRO)
 
     tvdbsimple.base.TVDB
 
@@ -72,7 +72,7 @@ Basic Authentication class for API key, login and token automatic handling funct
 
 
 
-#### Descendents
+### Descendents
 
     tvdbsimple.search.Search
 
@@ -94,13 +94,13 @@ Basic Authentication class for API key, login and token automatic handling funct
 
 
 
-#### Instance variables
+### Instance variables
 
-###### `tvdbsimple.base.USER`
+#### `tvdbsimple.base.USER`
 
 Stores username if available
 
-###### `tvdbsimple.base.USER_KEY`
+#### `tvdbsimple.base.USER_KEY`
 
 Stores user-key if available
 
