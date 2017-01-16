@@ -1,5 +1,3 @@
-# tvdbsimple.keys module
-
 This module implements the keys class of tvdbsimple.
 
 ## Classes
