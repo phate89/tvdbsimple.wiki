@@ -45,13 +45,14 @@ Returns a list of actors with their info.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> show = tvdb.Series(78804)
     >>> response = show.actors()
     >>> show.actors[0]['name']
     u'David Tennant'
+```
 
 #### `get_token`(self, forceNew=False)
 
