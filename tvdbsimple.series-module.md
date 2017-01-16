@@ -73,13 +73,14 @@ Returns a dict with the series info
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> show = tvdb.Series(78804)
     >>> response = show.info()
     >>> show.seriesName
     'Doctor Who (2005)'
+```
 
 #### `refresh_token`(self)
 
@@ -126,13 +127,14 @@ Returns a list of episodes with basic info.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> showeps = tvdb.Series_Episodes(78804)
     >>> response = showeps.all()
     >>> showeps.episodes[0]['episodeName']
     'Rose'
+```
 
 #### `get_token`(self, forceNew=False)
 
@@ -175,13 +177,14 @@ Returns a dict with a summary of the episodes.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> showeps = tvdb.Series_Episodes(78804)
     >>> response = showeps.summary()
     >>> showeps.airedEpisodes
     '267'
+```
 
 #### `update_filters`(self, **kwargs)
 
@@ -239,13 +242,14 @@ Returns a list of images.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> showimgs = tvdb.Series_Images(78804, resolution='1280x720')
     >>> response = showimgs.all()
     >>> showimgs.images[0]['resolution']
     '1280x720'
+```
 
 #### `fanart`(self, language='')
 
@@ -258,13 +262,14 @@ Returns a list of fanarts.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> showimgs = tvdb.Series_Images(78804)
     >>> response = showimgs.fanart()
     >>> showimgs.fanart[0]['resolution']
     '1280x720'
+```
 
 #### `get_token`(self, forceNew=False)
 
@@ -284,13 +289,14 @@ Returns a list of posters.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> showimgs = tvdb.Series_Images(78804)
     >>> response = showimgs.poster()
     >>> showimgs.poster[0]['resolution']
     '680x1000'
+```
 
 #### `query_params`(self)
 
@@ -316,13 +322,14 @@ Returns a list of season images.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> showimgs = tvdb.Series_Images(78804)
     >>> response = showimgs.season()
     >>> showimgs.season[0]['thumbnail']
     '_cache/seasons/34391-1.jpg'
+```
 
 #### `seasonwide`(self, language='')
 
@@ -335,13 +342,14 @@ Returns a list of seasonwide images.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> showimgs = tvdb.Series_Images(78804)
     >>> response = showimgs.seasonwide()
     >>> showimgs.seasonwide[0]['thumbnail']
     '_cache/seasonswide/78804-1.jpg'
+```
 
 #### `series`(self, language='')
 
@@ -354,13 +362,14 @@ Returns a list of series images.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> showimgs = tvdb.Series_Images(78804)
     >>> response = showimgs.series()
     >>> showimgs.series[0]['thumbnail']
     '_cache/text/34391.jpg'
+```
 
 #### `summary`(self)
 
@@ -371,13 +380,14 @@ Returns a dict with a summary of the images.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> showimgs = tvdb.Series_Images(78804)
     >>> response = showimgs.summary()
     >>> showimgs.summary['poster']
     53
+```
 
 #### `update_filters`(self, **kwargs)
 
