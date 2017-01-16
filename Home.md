@@ -42,34 +42,3 @@ License
 The module is distributed with a GPLv3 license, see [LICENSE](https://www.gnu.org/licenses/gpl-3.0.en.html) for more details
 
 copyright (c) 2017 by phate89.
-
-## Variables
-
-#### `KEYS`
-
-Contains `API_KEY` and `API_TOKEN`.
-
-To use the module you have to set at least the `API_KEY` value (THETVDb api key).
-You can also provide an `API_TOKEN` if you already have a valid one stored. If the 
-valid token doesn't work anymore the module will try to retrieve a new one
-using the `API_KEY` variable
-
-
-
-## Sub-modules
-
-tvdbsimple.base
-
-tvdbsimple.episode
-
-tvdbsimple.keys
-
-tvdbsimple.languages
-
-tvdbsimple.search
-
-tvdbsimple.series
-
-tvdbsimple.updates
-
-tvdbsimple.user
