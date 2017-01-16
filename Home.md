@@ -45,9 +45,9 @@ The module is distributed with a GPLv3 license, see [LICENSE](https://www.gnu.or
 
 copyright (c) 2017 by phate89.
 
-## Variables
+### Variables
 
-### `tvdbsimple.KEYS`
+#### `tvdbsimple.KEYS`
 
 Contains `API_KEY` and `API_TOKEN`.
 
