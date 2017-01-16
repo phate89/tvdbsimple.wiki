@@ -1,5 +1,3 @@
-# tvdbsimple.base module
-
 This module implements the base class of tvdbsimple.
 
 Handle automatically login, token creation and response basic stripping.
