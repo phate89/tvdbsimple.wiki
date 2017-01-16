@@ -1,6 +1,3 @@
-Examples
---------
-
 Once you have the *tvdbsimple* package installed and a TheTVDb API key, you can start to play with the data.
 
 First, import the library and assign your API_KEY.
