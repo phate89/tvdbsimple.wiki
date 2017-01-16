@@ -45,7 +45,8 @@ The module is distributed with a GPLv3 license, see [LICENSE](https://www.gnu.or
 
 copyright (c) 2017 by phate89.
 
-### Variables
+Module Variables
+--------------------
 
 #### `tvdbsimple.KEYS`
 
