@@ -1,4 +1,4 @@
-# tvdbsimple.base
+# tvdbsimple.base module
 
 This module implements the base class of tvdbsimple.
 
@@ -9,19 +9,9 @@ Handle automatically login, token creation and response basic stripping.
 ## Classes
 
 class `APIKeyError`
------------------------
-
+--------------
 
 Missing API key exception class in case of missing api
-
-
-
-### Ancestors (in MRO)
-
-* APIKeyError
-* exceptions.Exception
-* exceptions.BaseException
-* \_\_builtin\_\_.object
 
 
 
@@ -31,19 +21,10 @@ Missing API key exception class in case of missing api
 
 #### `message`
 
-Class `AuthenticationError`
------------------------
+class `AuthenticationError`
+--------------
+
 Authentication exception class for authentication errors
-
-### Ancestors (in MRO)
-
-* AuthenticationError
-
-* exceptions.Exception
-
-* exceptions.BaseException
-
-* \_\_builtin\_\_.object
 
 
 
@@ -54,19 +35,12 @@ Authentication exception class for authentication errors
 #### `message`
 
 class `TVDB`
-----------------
+--------------
 
 Basic Authentication class for API key, login and token automatic handling functionality.
 
 [See Authentication API section](https://api.thetvdb.com/swagger#!/Authentication)
 
-
-
-### Ancestors (in MRO)
-
-* TVDB
-
-* \_\_builtin\_\_.object
 
 
 ### Instance variables
