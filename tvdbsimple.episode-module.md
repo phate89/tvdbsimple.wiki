@@ -1,5 +1,3 @@
-# tvdbsimple.episode module
-
 This module implements the Episode functionality of TheTVDb API.
 Allows to retrieve episode detailed info.
 
