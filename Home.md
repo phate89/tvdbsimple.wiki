@@ -47,7 +47,7 @@ copyright (c) 2017 by phate89.
 
 ## Variables
 
-###### `tvdbsimple.KEYS`
+### `tvdbsimple.KEYS`
 
 Contains `API_KEY` and `API_TOKEN`.
 
