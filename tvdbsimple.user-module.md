@@ -41,13 +41,14 @@ Returns the updated list of the favorite series ids.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> user = tvdb.User('username', 'userkey')
     >>> response = user.add_favorite(78804)
     >>> response[-1]
     '78804'
+```
 
 #### `delete_favorite`(self, id)
 
@@ -59,13 +60,14 @@ Returns the updated list of the favorite series ids.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> user = tvdb.User('username', 'userkey')
     >>> response = user.delete_favorite(78804)
     >>> response[-1]
     '73545'
+```
 
 #### `favorites`(self)
 
@@ -76,13 +78,14 @@ Returns a list of the favorite series ids.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> user = tvdb.User('username', 'userkey')
     >>> response = user.favorites()
     >>> user.favorites[0]
     '73545'
+```
 
 #### `get_token`(self, forceNew=False)
 
@@ -99,13 +102,14 @@ Returns a dict with all the information of the user.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> user = tvdb.User('username', 'userkey')
     >>> response = user.info()
     >>> user.userName
     'username'
+```
 
 #### `refresh_token`(self)
 
@@ -147,11 +151,12 @@ Returns a list with the new updated rating.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> rtn = tvdb.User_Ratings('username', 'userkey')
     >>> response = rtn.add('series', 78804, 8)
+```
 
 #### `all`(self)
 
@@ -162,13 +167,14 @@ Returns a list of ratings info.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> rtn = tvdb.User_Rating('phate89', '3EF7CF9BBC8BB430')
     >>> response = rtn.all()
     >>> rtn.ratings[0]['ratingType']
     'episode'
+```
 
 #### `delete`(self, type, id)
 
@@ -182,11 +188,12 @@ Returns an empty dictionary.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> rtn = tvdb.User_Ratings('username', 'userkey')
     >>> response = rtn.delete('series', 78804)
+```
 
 #### `get_token`(self, forceNew=False)
 
