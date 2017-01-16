@@ -29,9 +29,9 @@ API Key
 -------
 You will need an API key to TheTVDb to access the API.  To obtain a key, follow these steps:
 
-1) Register for and verify an [account](http://thetvdb.com/?tab=register).
-2) [Log into](http://thetvdb.com/?tab=login) your account.
-3) [Go to this page](http://thetvdb.com/?tab=apiregister) and fill your details to generate a new API key.
+1. Register for and verify an [account](http://thetvdb.com/?tab=register).
+2. [Log into](http://thetvdb.com/?tab=login) your account.
+3. [Go to this page](http://thetvdb.com/?tab=apiregister) and fill your details to generate a new API key.
 
 Examples
 --------
