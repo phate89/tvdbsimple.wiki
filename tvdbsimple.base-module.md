@@ -8,7 +8,9 @@ Handle automatically login, token creation and response basic stripping.
 
 ## Classes
 
-### `tvdbsimple.base.APIKeyError`
+class `APIKeyError`
+-----------------------
+
 
 Missing API key exception class in case of missing api
 
@@ -16,47 +18,43 @@ Missing API key exception class in case of missing api
 
 ### Ancestors (in MRO)
 
-    tvdbsimple.base.APIKeyError
-
-    exceptions.Exception
-
-    exceptions.BaseException
-
-    __builtin__.object
+* APIKeyError
+* exceptions.Exception
+* exceptions.BaseException
+* \_\_builtin\_\_.object
 
 
 
 ### Class variables
 
-#### `tvdbsimple.base.args`
+#### `args`
 
-#### `tvdbsimple.base.message`
+#### `message`
 
-### `tvdbsimple.base.AuthenticationError`
-
+Class `AuthenticationError`
+-----------------------
 Authentication exception class for authentication errors
-
-
 
 ### Ancestors (in MRO)
 
-    tvdbsimple.base.AuthenticationError
+* AuthenticationError
 
-    exceptions.Exception
+* exceptions.Exception
 
-    exceptions.BaseException
+* exceptions.BaseException
 
-    __builtin__.object
+* \_\_builtin\_\_.object
 
 
 
 ### Class variables
 
-#### `tvdbsimple.base.args`
+#### `args`
 
-#### `tvdbsimple.base.message`
+#### `message`
 
-### `tvdbsimple.base.TVDB`
+class `TVDB`
+----------------
 
 Basic Authentication class for API key, login and token automatic handling functionality.
 
@@ -66,9 +64,9 @@ Basic Authentication class for API key, login and token automatic handling funct
 
 ### Ancestors (in MRO)
 
-    tvdbsimple.base.TVDB
+* TVDB
 
-    __builtin__.object
+* \_\_builtin\_\_.object
 
 
 
@@ -96,19 +94,19 @@ Basic Authentication class for API key, login and token automatic handling funct
 
 ### Instance variables
 
-#### `tvdbsimple.base.USER`
+#### `USER`
 
 Stores username if available
 
-#### `tvdbsimple.base.USER_KEY`
+#### `USER_KEY`
 
 Stores user-key if available
 
 
 
-#### Methods
+### Methods
 
-###### `tvdbsimple.base.__init__`(self, id=0, user=None, key=None)
+#### `__init__`(self, id=0, user=None, key=None)
 
 Initialize the base class.
 
@@ -119,14 +117,14 @@ authenticate with the user, you can find it in the
 [account info](http://thetvdb.com/?tab=userinfo) under account identifier., 
 the language id you want to use to retrieve the info.
 
-###### `tvdbsimple.base.get_token`(self, forceNew=False)
+#### `get_token`(self, forceNew=False)
 
 Get the existing token or creates it if it doesn't exist.
         Returns the API token.
 
 If `forceNew` is true  the function will do a new login to retrieve the token.
 
-###### `tvdbsimple.base.refresh_token`(self)
+#### `refresh_token`(self)
 
 Refresh the current token set in the module.
 
