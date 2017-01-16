@@ -1,4 +1,4 @@
-# tvdbsimple
+# tvdbsimple module
 
 `tvdbsimple` is a wrapper, written in Python, for TheTVDb.com 
 API v2.  By calling the functions available in `tvdbsimple` you can simplify 
@@ -31,9 +31,9 @@ API Key
 -------
 You will need an API key to TheTVDb to access the API.  To obtain a key, follow these steps:
 
-1. Register for and verify an [account](http://thetvdb.com/?tab=register).
-2. [Log into](http://thetvdb.com/?tab=login) your account.
-3. [Go to this page](http://thetvdb.com/?tab=apiregister) and fill your details to generate a new API key.
+1) Register for and verify an [account](http://thetvdb.com/?tab=register).
+2) [Log into](http://thetvdb.com/?tab=login) your account.
+3) [Go to this page](http://thetvdb.com/?tab=apiregister) and fill your details to generate a new API key.
 
 Examples
 --------
@@ -45,10 +45,9 @@ The module is distributed with a GPLv3 license, see [LICENSE](https://www.gnu.or
 
 copyright (c) 2017 by phate89.
 
-Module Variables
---------------------
+## Variables
 
-#### `tvdbsimple.KEYS`
+#### `KEYS`
 
 Contains `API_KEY` and `API_TOKEN`.
 
