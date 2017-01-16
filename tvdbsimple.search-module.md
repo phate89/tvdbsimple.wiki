@@ -51,13 +51,14 @@ Returns a list series with basic information that matches your search.
 
 For example
 
-    #!python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> search = tvdb.Search()
     >>> reponse = search.series("doctor who 2005")
     >>> search.series[0]['seriesName']
     'Doctor Who (2005)'
+```
 
 #### `series_params`(self)
 
