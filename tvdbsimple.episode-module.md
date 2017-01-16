@@ -39,14 +39,13 @@ It returns a dictionary with all the episode info.
 
 For example
 
-
-'''python
+```python
     >>> import tvdbsimple as tvdb
     >>> tvdb.KEYS.API_KEY = 'YOUR_API_KEY'
     >>> ep = tvdb.Episode(5330530)
     >>> ep.imdbId
     'tt4701544'
-'''
+```
 
 #### `refresh_token`(self)
 
