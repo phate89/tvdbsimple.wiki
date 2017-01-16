@@ -69,29 +69,6 @@ Basic Authentication class for API key, login and token automatic handling funct
 * \_\_builtin\_\_.object
 
 
-
-### Descendents
-
-    tvdbsimple.search.Search
-
-    tvdbsimple.series.Series
-
-    tvdbsimple.series.Series_Episodes
-
-    tvdbsimple.series.Series_Images
-
-    tvdbsimple.languages.Languages
-
-    tvdbsimple.episode.Episode
-
-    tvdbsimple.updates.Updates
-
-    tvdbsimple.user.User
-
-    tvdbsimple.user.User_Ratings
-
-
-
 ### Instance variables
 
 #### `USER`
